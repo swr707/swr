@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Диас Джапаров — Практическая работа</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<div id="progress"></div>
+
+<nav id="nav-dots">
+  <button class="dot active" onclick="scrollToSection(0)" title="Главная"></button>
+  <button class="dot" onclick="scrollToSection(1)" title="Компания"></button>
+  <button class="dot" onclick="scrollToSection(2)" title="Технологии"></button>
+  <button class="dot" onclick="scrollToSection(3)" title="Задачи"></button>
+  <button class="dot" onclick="scrollToSection(4)" title="Итоги"></button>
+  <button class="dot" onclick="scrollToSection(5)" title="Конец"></button>
+</nav>
+
+<!-- ======================================
+     СЕКЦИЯ 1 — ГЕРОЙ
+======================================= -->
+<section id="hero">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="bg-grid"></div>
+
+  <div class="container">
+    <div class="hero-grid">
+      <!-- Left -->
+      <div>
+        <div class="hero-eyebrow reveal">Практическая работа</div>
+        <h1 class="hero-name reveal reveal-delay-1">
+          Джапаров<br>
+          <span class="accent">Диас</span>
+        </h1>
+        <p class="hero-subtitle reveal reveal-delay-2">
+         Специальность Web-дизайн<br>
+          Костанайский региональный университет имени Ахмета Байтурсынова
+        </p>
+        <div class="hero-meta reveal reveal-delay-3">
+          <div class="hero-tag">Компания <span>ТОО «24SaaS»</span></div>
+          <div class="hero-tag">Проект <span>BalancePsy</span></div>
+          <div class="hero-tag">KRU</div>
+        </div>
+      </div>
+
+      <!-- Right: photo -->
+      <div class="hero-photo reveal reveal-delay-2">
+  <div class="photo-glow"></div>
+  <div class="photo-frame">
+    <img src="https://avatars.mds.yandex.net/get-altay/10700956/2a0000018c971d51b2bdd8c1cb758522a9f2/XXL_height" alt="Моё фото" class="hero-photo-img">
+
+    <div class="float-el fe1" style="color: var(--accent1)">курить запрещено</div>
+    <div class="float-el fe2">🔧 парковка толлько для предподавателей</div>
+    <div class="float-el fe3">🐳 где пропуск?</div>
+  </div>
+  <div class="photo-badge">как то так 🚀</div>
+</div>
+
+  <div class="scroll-hint">
+    <span>Листай вниз</span>
+    <div class="scroll-arrow">↓</div>
+  </div>
+</section>
+
+<!-- ======================================
+     СЕКЦИЯ 2 — КОМПАНИЯ
+======================================= -->
+<section id="company">
+  <div class="orb orb2"></div>
+  <div class="bg-grid"></div>
+
+  <div class="container">
+    <div class="company-layout">
+      <!-- Left sticky photo/info -->
+      <div class="company-photo-wrap reveal">
+        <div class="sep"></div>
+        <div class="section-label">Место практики</div>
+        <h2 class="section-title">ТОО<br>«24SaaS»</h2>
+        <p class="section-desc">Ведущий казахстанский IaaS/SaaS-провайдер, расположенный в технопарке Astana Hub.</p>
+
+        <div style="margin-top: 32px;">
+          <div class="company-photo-box">
+            <div class="photo-media">
+              <img src="photo/24saas.png" alt="Фото для блока о компании" class="company-photo-img">
+            </div>
+          </div>
+        </div>
+
+        <div class="company-info-block">
+          <div class="info-row">
+            <div class="info-icon">📍</div>
+            <div>
+              <div class="info-label">Расположение</div>
+              <div class="info-value">Astana Hub, Астана, Казахстан</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">👤</div>
+            <div>
+              <div class="info-label">CEO</div>
+              <div class="info-value">Даулет Аубакиров</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">🛡️</div>
+            <div>
+              <div class="info-label">Сертификация</div>
+              <div class="info-value">PCI DSS соответствие</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">🌐</div>
+            <div>
+              <div class="info-label">Дата-центры</div>
+              <div class="info-value">Алматы & Астана (Казахтелеком)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: services -->
+      <div>
+        <div class="section-label reveal reveal-delay-1" style="margin-top: 8px;">Услуги компании</div>
+        <div class="services-grid">
+          <div class="service-chip reveal reveal-delay-1">
+            <div class="service-chip-icon">🖥️</div>
+            <div class="service-chip-name">VDC / VPS</div>
+            <div class="service-chip-desc">Виртуальные дата-центры и частные серверы с гибкими ресурсами</div>
+          </div>
+          <div class="service-chip reveal reveal-delay-2">
+            <div class="service-chip-icon">☁️</div>
+            <div class="service-chip-name">Облачное хранилище</div>
+            <div class="service-chip-desc">Масштабируемое и надёжное хранение данных</div>
+          </div>
+          <div class="service-chip reveal reveal-delay-3">
+            <div class="service-chip-icon">🔒</div>
+            <div class="service-chip-name">Виртуальный файрвол</div>
+            <div class="service-chip-desc">Защита сети и контроль трафика</div>
+          </div>
+          <div class="service-chip reveal reveal-delay-4">
+            <div class="service-chip-icon">💾</div>
+            <div class="service-chip-name">BaaS / DRaaS</div>
+            <div class="service-chip-desc">Резервное копирование и аварийное восстановление</div>
+          </div>
+          <div class="service-chip reveal reveal-delay-5">
+            <div class="service-chip-icon">📧</div>
+            <div class="service-chip-name">Корп. почта</div>
+            <div class="service-chip-desc">Защищённые почтовые решения для бизнеса</div>
+          </div>
+          <div class="service-chip reveal reveal-delay-1">
+            <div class="service-chip-icon">🎧</div>
+            <div class="service-chip-name">24/7 Service Desk</div>
+            <div class="service-chip-desc">Круглосуточная техническая поддержка клиентов</div>
+          </div>
+        </div>
+
+        <!-- BalancePsy intro -->
+        <div style="margin-top: 48px; padding: 32px; background: var(--card); border-radius: 20px; border: 1px solid rgba(255,255,255,0.06);" class="reveal reveal-delay-2">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+            <div style="font-size: 28px;">🧠</div>
+            <div>
+              <div style="font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700;">BalancePsy</div>
+              <div style="font-size: 12px; color: var(--muted);">Основной проект практики</div>
+            </div>
+          </div>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.7;">
+            Комплексная цифровая платформа для онлайн-консультаций с психологами — видеосессии, аудиозвонки, чат. Доступная психологическая помощь без ограничений.
+          </p>
+          <div class="task-photo-box" style="margin-top: 20px;">
+            <div class="photo-media">
+              <img src="photo/balancepsy.png" alt="Фото для блока BalancePsy" class="task-photo-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     СЕКЦИЯ 3 — ТЕХНОЛОГИИ
+======================================= -->
+<section id="tech">
+  <div class="orb orb3"></div>
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="tech-header reveal">
+      <div class="section-label">Технологический стек</div>
+      <h2 class="section-title">Инструменты,<br>с которыми я работал</h2>
+      <p class="section-desc">Полный цикл разработки — от UI до инфраструктуры</p>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-card tc-flutter reveal reveal-delay-1">
+        <div class="tech-badge">Frontend</div>
+        <div class="tech-logo">📱</div>
+        <div class="tech-name">Flutter / Dart</div>
+        <div class="tech-role">Кроссплатформенный фреймворк. Единая кодовая база для Android, iOS и Web. Разработка всех экранов и UI-компонентов.</div>
+      </div>
+      <div class="tech-card tc-java reveal reveal-delay-2">
+        <div class="tech-badge">Backend</div>
+        <div class="tech-logo">☕</div>
+        <div class="tech-name">Java Spring Boot</div>
+        <div class="tech-role">REST API, JWT-авторизация, бизнес-логика, управление профилями пользователей и психологов.</div>
+      </div>
+      <div class="tech-card tc-pg reveal reveal-delay-3">
+        <div class="tech-badge">Database</div>
+        <div class="tech-logo">🐘</div>
+        <div class="tech-name">PostgreSQL</div>
+        <div class="tech-role">Реляционная СУБД. Хранение пользователей, расписаний, истории консультаций и сообщений.</div>
+      </div>
+      <div class="tech-card tc-directus reveal reveal-delay-1">
+        <div class="tech-badge">CMS</div>
+        <div class="tech-logo">📋</div>
+        <div class="tech-name">Directus</div>
+        <div class="tech-role">Headless CMS для управления контентом, статьями, медиафайлами и профилями специалистов.</div>
+      </div>
+      <div class="tech-card tc-docker reveal reveal-delay-2">
+        <div class="tech-badge">DevOps</div>
+        <div class="tech-logo">🐳</div>
+        <div class="tech-name">Docker</div>
+        <div class="tech-role">Контейнеризация всех компонентов. Docker Compose для оркестрации. Развёртывание на инфраструктуре 24SaaS.</div>
+      </div>
+      <div class="tech-card tc-jitsi reveal reveal-delay-3">
+        <div class="tech-badge">Video</div>
+        <div class="tech-logo">📹</div>
+        <div class="tech-name">Jitsi SDK</div>
+        <div class="tech-role">Интеграция видеозвонков в мобильную версию. Обновление интерфейса видеовстреч для веб-версии.</div>
+      </div>
+    </div>
+
+    <!-- Tech stack photo -->
+    <div class="task-photo-box reveal" style="margin-top: 32px; max-width: 700px; margin-left: auto; margin-right: auto; height: 200px;">
+      <div class="photo-media">
+        <img src="photo/ide.png" alt="Фото для технологического стека" class="task-photo-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     СЕКЦИЯ 4 — ЗАДАЧИ
+======================================= -->
+<section id="tasks">
+  <div class="orb orb1" style="opacity:0.2;"></div>
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="tasks-layout">
+      <!-- Sticky left -->
+      <div class="tasks-sticky reveal">
+        <div class="sep"></div>
+        <div class="section-label">Что я делал</div>
+        <h2 class="section-title">5 блоков<br>задач</h2>
+        <p class="section-desc">Полный цикл — от кода до релиза в App Store и Google Play.</p>
+
+        <div class="task-photo-box" style="margin-top: 32px;">
+          <div class="photo-media">
+            <img src="photo/task.png" alt="Фото для блока задач" class="task-photo-img">
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline right -->
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot">📱</div>
+          <div class="tl-content">
+            <div class="tl-num">Блок 2.1</div>
+            <div class="tl-title">Клиентская часть на Flutter</div>
+            <div class="tl-desc">
+              Доработал UI для мобильной и веб-версии. Переработал сценарии регистрации и диагностики. Реализовал ответы на сообщения, редактирование и удаление с ограничением по времени. Интегрировал Jitsi SDK для видеозвонков.
+            </div>
+            <div class="task-photo-box">
+              <div class="photo-media">
+                <img src="photo/home.png" alt="Фото для Flutter блока" class="task-photo-img">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal reveal-delay-1">
+          <div class="tl-dot">☕</div>
+          <div class="tl-content">
+            <div class="tl-num">Блок 2.2</div>
+            <div class="tl-title">Серверная логика Spring Boot</div>
+            <div class="tl-desc">
+              Доработал API для пользователей и профилей. Реализовал логику деактивации и удаления аккаунта. Переработал backend-процессы верификации психологов. Создал endpoint обратной связи.
+            </div>
+            <div class="task-photo-box">
+              <div class="photo-media">
+                <img src="photo/backend.png" alt="Фото для backend блока" class="task-photo-img">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal reveal-delay-2">
+          <div class="tl-dot">🐘</div>
+          <div class="tl-content">
+            <div class="tl-num">Блок 2.3</div>
+            <div class="tl-title">PostgreSQL и Directus</div>
+            <div class="tl-desc">
+              Обновил структуру БД под новые требования. Доработал модель данных верификации психологов. Настроил контентный блок статей через Directus. Проанализировал проблемы с медиафайлами.
+            </div>
+            <div class="task-photo-box">
+              <div class="photo-media">
+                <img src="photo/directus.png" alt="Фото для базы данных" class="task-photo-img">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal reveal-delay-3">
+          <div class="tl-dot">🐳</div>
+          <div class="tl-content">
+            <div class="tl-num">Блок 2.4</div>
+            <div class="tl-title">Docker и развёртывание</div>
+            <div class="tl-desc">
+              Сопровождал контейнерную архитектуру (backend, PostgreSQL, Directus, веб). Настраивал домены и маршрутизацию. Диагностировал ошибки запуска. Проверял доступность API после изменений.
+            </div>
+            <div class="task-photo-box">
+              <div class="photo-media">
+                <img src="photo/docker.png" alt="Фото для Docker блока" class="task-photo-img">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal reveal-delay-4">
+          <div class="tl-dot">🚀</div>
+          <div class="tl-content">
+            <div class="tl-num">Блок 2.5</div>
+            <div class="tl-title">Подготовка к релизу</div>
+            <div class="tl-desc">
+              Подготовил Android и iOS сборки. Настроил release-конфигурации и подпись APK. Изучил требования Google Play и App Store. Подготовил публичные страницы политики конфиденциальности.
+            </div>
+            <div class="task-photo-box">
+              <div class="photo-media">
+                <img src="photo/play.png" alt="Фото для релизного блока" class="task-photo-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     СЕКЦИЯ 5 — ИТОГИ
+======================================= -->
+<section id="results">
+  <div class="orb orb2" style="opacity:0.3;"></div>
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="results-header reveal">
+      <div class="section-label">Результаты</div>
+      <h2 class="section-title">Что я приобрёл<br>за время практики</h2>
+    </div>
+
+    <div class="results-grid">
+      <div class="result-card reveal reveal-delay-1">
+        <div class="result-bg-icon">📱</div>
+        <div class="result-number">5+</div>
+        <div class="result-label">Технологий освоено</div>
+        <div class="result-sub">Flutter, Spring Boot, PostgreSQL, Directus, Docker</div>
+      </div>
+      <div class="result-card reveal reveal-delay-2">
+        <div class="result-bg-icon">🔧</div>
+        <div class="result-number">30+</div>
+        <div class="result-label">Задач выполнено</div>
+        <div class="result-sub">Фичи, фиксы, рефакторинг, DevOps, релиз</div>
+      </div>
+      <div class="result-card reveal reveal-delay-3">
+        <div class="result-bg-icon">🌐</div>
+        <div class="result-number">3</div>
+        <div class="result-label">Платформы</div>
+        <div class="result-sub">Android, iOS и Web — единая кодовая база</div>
+      </div>
+      <div class="result-card reveal reveal-delay-4">
+        <div class="result-bg-icon">🚀</div>
+        <div class="result-number">1</div>
+        <div class="result-label">Реальный продукт</div>
+        <div class="result-sub">BalancePsy — от разработки до подготовки к публикации</div>
+      </div>
+      <div class="result-card big reveal reveal-delay-2">
+        <div class="result-bg-icon">💡</div>
+        <div style="margin-bottom: 24px;">
+          <div class="result-label" style="font-size: 20px; font-family: 'Syne', sans-serif;">Приобретённые навыки</div>
+          <div class="result-sub" style="margin-top: 8px;">Практический опыт full-stack разработки в реальной компании</div>
+        </div>
+        <div class="skills-list">
+          <span class="skill-tag skill-cyan">Flutter / Dart</span>
+          <span class="skill-tag skill-orange">Java Spring Boot</span>
+          <span class="skill-tag skill-cyan">REST API Design</span>
+          <span class="skill-tag skill-green">PostgreSQL</span>
+          <span class="skill-tag skill-purple">Directus CMS</span>
+          <span class="skill-tag skill-cyan">Docker & Compose</span>
+          <span class="skill-tag skill-green">JWT Auth</span>
+          <span class="skill-tag skill-purple">Jitsi SDK</span>
+          <span class="skill-tag skill-orange">Google Play Publish</span>
+          <span class="skill-tag skill-cyan">App Store Connect</span>
+          <span class="skill-tag skill-green">DevOps практики</span>
+          <span class="skill-tag skill-purple">Командная разработка</span>
+        </div>
+        <div class="task-photo-box" style="margin-top: 24px;">
+          <div class="photo-media">
+            <img src="photo/team.jpg" alt="Фото для итогового блока" class="task-photo-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     СЕКЦИЯ 6 — ФИНАЛ
+======================================= -->
+<section id="outro">
+  <div class="orb orb1" style="opacity:0.3;"></div>
+  <div class="orb orb2" style="opacity:0.3;"></div>
+  <div class="bg-grid"></div>
+  <div class="container reveal">
+    <div class="section-label">Заключение</div>
+    <h2 class="outro-title">
+      Реальный проект.<br>
+      <span class="line2">Реальный опыт.</span>
+    </h2>
+    <p class="outro-desc">
+      Практика в 24SaaS дала мне понимание полного жизненного цикла продукта — от первой строки кода до релиза в сторах.
+    </p>
+
+    <div style="padding: 32px; background: var(--card); border-radius: 24px; border: 1px solid rgba(255,255,255,0.06); max-width: 640px; margin: 0 auto;" class="reveal reveal-delay-1">
+      <p style="font-size: 15px; color: var(--muted); line-height: 1.8; font-style: italic;">
+        «Реальный продукт требует не только разработки новых функций, но и постоянной технической поддержки, тестирования, исправления ошибок, согласования архитектурных решений и адаптации под требования платформ.»
+      </p>
+      <div style="margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--accent1);">— Байділда Алдияр</div>
+    </div>
+
+    <div class="outro-details reveal reveal-delay-2">
+      <div class="outro-detail">
+        <div class="outro-detail-val">ПО-2301</div>
+        <div class="outro-detail-key">Группа</div>
+      </div>
+      <div class="outro-divider"></div>
+      <div class="outro-detail">
+        <div class="outro-detail-val">24SaaS</div>
+        <div class="outro-detail-key">Компания</div>
+      </div>
+      <div class="outro-divider"></div>
+      <div class="outro-detail">
+        <div class="outro-detail-val">BalancePsy</div>
+        <div class="outro-detail-key">Проект</div>
+      </div>
+      <div class="outro-divider"></div>
+      <div class="outro-detail">
+        <div class="outro-detail-val">2026</div>
+        <div class="outro-detail-key">Год</div>
+      </div>
+    </div>
+
+    <div style="margin-top: 48px; font-size: 12px; color: var(--muted); opacity: 0.5;">
+      Колледж Astana IT University · Производственная практика · Руководитель: Калиматова А.Е.
+    </div>
+  </div>
+</section>
+
+<script>
+// Cursor
+const cursor = document.getElementById('cursor');
+const trail = document.getElementById('cursorTrail');
+let mx=0, my=0, tx=0, ty=0;
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cursor.style.left = mx - 6 + 'px';
+  cursor.style.top = my - 6 + 'px';
+});
+function animTrail() {
+  tx += (mx - tx) * 0.12;
+  ty += (my - ty) * 0.12;
+  trail.style.left = tx - 18 + 'px';
+  trail.style.top = ty - 18 + 'px';
+  requestAnimationFrame(animTrail);
+}
+animTrail();
+
+// Progress
+const progress = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  progress.style.width = pct + '%';
+});
+
+// Sections & nav dots
+const sections = document.querySelectorAll('section');
+const dots = document.querySelectorAll('.dot');
+
+function scrollToSection(i) {
+  sections[i].scrollIntoView({ behavior: 'smooth' });
+}
+
+// Intersection observer for nav dots + reveal
+const dotObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = Array.from(sections).indexOf(e.target);
+      dots.forEach((d,i) => d.classList.toggle('active', i === idx));
+    }
+  });
+}, { threshold: 0.4 });
+
+sections.forEach(s => dotObs.observe(s));
+
+// Reveal
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+// Parallax orbs on scroll
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  document.querySelectorAll('.orb').forEach((orb, i) => {
+    orb.style.transform = `translateY(${y * (i % 2 === 0 ? 0.05 : -0.05)}px)`;
+  });
+});
+</script>
+</body>
+</html>
